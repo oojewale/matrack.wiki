@@ -13,11 +13,11 @@ generates associated views and helper. If your controller name is users, this co
 
   **NOTE**: Controller  names are in plural forms. The framework automatically pluralizes controller  names in singular form.
 
-* matrack generate model [model_name] (alias `g`): Generates new model with the specified name. If your model name is user, this command should be run as `matrack generate model user` or `matrack g model user`.
+* matrack generate model [model_name] { alias `g` }: Generates new model with the specified name. If your model name is user, this command should be run as `matrack generate model user` or `matrack g model user`.
   This command can also be run with the model properties passed as parameters. E.g
     `matrack g model user name:str age:int birthday:date`
 
      **NOTE**: The model properties must be passed in the specified format with the property name followed by a colon and by the field type of the property. Notice that there is no space between the three.
-     For more information on models please check the [orm documentation](https://github.com/andela-oojewale/matrack/wiki/Home).
+     For more information on models please check the [orm documentation](https://github.com/andela-oojewale/matrack/wiki/ORM).
 
 
