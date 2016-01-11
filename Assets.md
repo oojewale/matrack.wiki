@@ -1,20 +1,10 @@
+The following are automatically generated in the assets directory.
 
-This page contains the major documentation of Matrack gem version 0.1.0. More details can be found on the following sub-pages.
+* **css**: Should contain stylesheet files for your app. Contains a default application.css file which must be present if you want to run your app with stylesheet from the assets folder. All other css files must be imported in this file, as it serves as base to all css files.
 
-To create a matrack application run:
+* **js**: Should contain javascript files for your app. Contains a default application.css file which must be present if you want to run your app with javascript from the assets folder. All other javascript files must be linked this file, as it serves as base to all javascript files.
 
-  `matrack new your_app_name`
+   If you want to use another css/javascript file as the base file. Create the file in the css/javascript folder            (as the case may be) and change the variable passed to the `include_stylesheet` or `include_javascript` helper    to the name of your chosen base file, without the ".css" or ".js" extension.
 
-This generates certain directories and files that are essential to the creation  of your new app such as:
-   * assets: This contains all asset folders. More information can be found in [asset documentation](link to assets file).
-   * controllers: This will contain all controllers. It has a default application contoller from which all contollers inherit. This file may not be renamed.
-   * helpers: This will contain all helpers.
-   * models: This will contain all models.
-   * views: This will contain all views in folder that have the same name as their respective controllers.
-
-     Also contains a layout folder that contains two files, viz:
-      * application.html.erb - The base layout for all views.
-      * invalid.html.erb - It is displayed when a user visits a non-existing route.
-
-      NB: The content of the body tag of these two files may be edited but the files may not be deleted.
-      More information can be found in [generators documentation](link to assets file).
+* **images**: Should contain all images to be used in the app. If you want a favicon for your app. Include the file in this folder with the name "favicon.png". Other images in this directory can be accessed by passing the image name (e.g "image.jpg") to the `image_tag` helper.
+Note: The favicon must have be a png file to use the `display_favicon` helper.
