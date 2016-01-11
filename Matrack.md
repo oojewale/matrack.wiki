@@ -6,7 +6,7 @@ To create a matrack application run:
   `matrack new your_app_name`
 
 This generates certain directories and files that are essential to the creation  of your new app such as:
-   * assets: This contains all asset folders. More information can be found in [asset documentation](link to assets file).
+   * assets: This contains all asset folders. More information can be found in [asset documentation](https://github.com/andela-oojewale/matrack/wiki/Assets).
    * controllers: This will contain all controllers. It has a default application contoller from which all contollers inherit. This file may not be renamed.
    * helpers: This will contain all helpers.
    * models: This will contain all models.
