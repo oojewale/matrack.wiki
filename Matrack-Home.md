@@ -17,4 +17,4 @@ This generates certain directories and files that are essential to the creation 
       * invalid.html.erb - It is displayed when a user visits a non-existing route.
 
       NB: The content of the body tag of these two files may be edited but the files may not be deleted.
-      More information can be found in [generators documentation](link to assets file).
+      More information can be found in [generators documentation](https://github.com/andela-oojewale/matrack/wiki/Generators).
