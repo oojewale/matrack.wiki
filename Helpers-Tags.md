@@ -1,26 +1,26 @@
 The following are the list of available helper tags
 
-* textbox_tag - Generates text input field element. Accepts the field multiple parameters as shown below:
+* Textbox_tag - Generates text input field element. Accepts multiple parameters as shown below:
  
-   `textbox_tag(name, value, class_name, placeholder, req, disabled)`
+   `textbox_tag(name, value, class_name, placeholder, required, disabled)`
 
-* password_tag - Generates an password input field element. Can be used as shown below: 
+* Password_tag - Generates a password input field element. Can be used as shown below: 
 
-   `password_tag(name, class_name, holder, req, disabled)`
+   `password_tag(name, class_name, holder, required, disabled)`
 
-* emailbox_tag - Generates an password input field element. Also validates any email inputed in this field if no pattern is explicitly specified. Can be used as shown below:
+* Emailbox_tag - Generates an email input field element. Also validates any email inputed in this field if no pattern is explicitly specified. Can be used as shown below:
 
-  `emailbox_tag(name, value, class_name, holder, req, disabled, pattern)`
+  `emailbox_tag(name, value, class_name, holder, required, disabled, pattern)`
 
-* submit_tag - Generates a submit element. Can be used as shown below:
+* Submit_tag - Generates a submit element. Can be used as shown below:
 
    `submit_tag(name, value, class_name)`
 
-* link_tag - Generates an anchor tag. Can be used as:
+* Link_tag - Generates an anchor tag. Can be used as:
 
     `link_tag(ref, class_name, title)`
 
-* image_tag - Generates an image tag element. All images that will be passed as parameters to this method must be stored in app > assets > images directory unless default configuration settings are modified(which is not expected). The tag can be used as:
+* Image_tag - Generates an image tag element. All images that will be passed as parameters to this method must be located in   **app > assets > images** directory unless default configuration settings are modified(which is not expected). The tag can be used as:
 
   `image_tag(name, alt)`
 
